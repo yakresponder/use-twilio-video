@@ -10,7 +10,7 @@
     "prop-types": "^15.6.2",
     "react": "file:../node_modules/react",
     "react-dom": "^16.9.0",
-    "react-scripts": "^3.0.1",
+    "react-scripts": "^5.0.1",
     "twilio": "^3.66.0",
     "twilio-video": "^2.15.2",
     "use-twilio-video": "file:.."
